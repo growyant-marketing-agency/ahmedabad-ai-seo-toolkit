@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Performance Marketing Calculator: Break-even ROAS and Cost per Lead</title>
+<meta name="description" content="Free calculator for Indian businesses. Find your break-even ROAS, maximum cost per lead and expected profit from Meta Ads and Google Ads.">
+<link rel="canonical" href="https://growyant-marketing-agency.github.io/ahmedabad-ai-seo-toolkit/performance-marketing-calculator/">
+<meta property="og:title" content="Performance Marketing Calculator: Break-even ROAS and Cost per Lead">
+<meta property="og:description" content="Free calculator for Indian businesses. Find your break-even ROAS, maximum cost per lead and expected profit from Meta Ads and Google Ads.">
+<meta property="og:url" content="https://growyant-marketing-agency.github.io/ahmedabad-ai-seo-toolkit/performance-marketing-calculator/">
+<meta property="og:type" content="website">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Performance Marketing Calculator", "url": "https://growyant-marketing-agency.github.io/ahmedabad-ai-seo-toolkit/performance-marketing-calculator/", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}, "publisher": {"@type": "Organization", "name": "Growyant Marketing Agency", "url": "https://growyant.com"}}</script>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap"><div class="top"><a href="../">All free tools</a><a href="../blog/performance-marketing-agency-ahmedabad/">Read the guide</a></div>
+<h1>Performance marketing calculator</h1>
+<p>See if your Meta Ads or Google Ads can make a profit, and the most you can pay for one lead. What you type stays in your browser.</p></div><div class="print"></div></header>
+<main class="wrap" style="padding-top:26px">
+<section class="tool">
+<h2>Enter your numbers</h2>
+<p class="hint">Use last month's real results if you have them. The numbers shown are only an example, not a price or a typical result.</p>
+<div class="grid">
+<label>Average sale value (₹)<input type="number" step="any" id="aov" value="3500" min="0"></label>
+<label>Gross margin (%)<input type="number" step="any" id="m" value="40" min="0" max="100"></label>
+<label>Monthly ad budget (₹)<input type="number" step="any" id="b" value="30000" min="0"></label>
+<label>Monthly agency fee (₹)<input type="number" step="any" id="fee" value="15000" min="0"></label>
+<label>Cost per lead (₹)<input type="number" step="any" id="cpl" value="80" min="0"></label>
+<label>Leads who buy (%)<input type="number" step="any" id="cr" value="10" min="0" max="100"></label>
+<label>Profit you want each month (₹)<input type="number" step="any" id="tp" value="20000" min="0"></label>
+</div>
+<label class="inline"><input type="checkbox" id="gst"><span>Add 18% GST to ad budget and fee. Tick this if you cannot claim input tax credit. Ask your CA if you are not sure.</span></label>
+<div class="out" id="out" aria-live="polite"></div>
+</section>
+<section class="tool"><h2>What these numbers mean</h2>
+<ul>
+<li><strong>ROAS</strong> is sales from ads divided by ad budget. A ROAS of 4 means ₹4 of sales for every ₹1 of ads.</li>
+<li><strong>Break-even ROAS</strong> is the point where you make no profit and no loss. It depends on your margin.</li>
+<li><strong>Gross margin</strong> is what is left from a sale after the cost of the product, before ads, rent and salaries.</li>
+</ul>
+<p>The calculator does not include rent, salaries, returns or repeat purchases.</p></section>
+<div class="cta"><h2>Want help improving these numbers?</h2><p>Growyant plans, shoots and runs Meta Ads and Google Ads for local businesses in Ahmedabad.</p><a class="btn" href="https://growyant.com/meta-google-ads-agency-ahmedabad/">See our ads service</a><a class="btn" href="https://wa.me/918200505910?text=Hello%20Growyant%2C%20I%20want%20to%20discuss%20ads%20for%20my%20business.">Chat on WhatsApp</a></div>
+</main>
+<footer class="wrap">Made in Nikol, Ahmedabad by <a href="https://growyant.com">Growyant Marketing Agency</a>. Free and open source under the MIT licence. <a href="https://github.com/growyant-marketing-agency/ahmedabad-ai-seo-toolkit">View on GitHub</a></footer>
+<script>
+const $=i=>document.getElementById(i),ids=["aov","m","b","fee","cpl","cr","tp"];
+const el=(t,x,c)=>{const e=document.createElement(t);e.textContent=x;if(c)e.className=c;return e};
+const inr=n=>(n<0?"-":"")+"₹"+Math.abs(Math.round(n)).toLocaleString("en-IN");
+const dec=n=>n.toLocaleString("en-IN",{maximumFractionDigits:1});
+function calc(v){
+ const k=v.gst?1.18:1,cost=(v.b+v.fee)*k,gp=v.aov*v.m/100,c=v.cr/100;
+ const leads=v.b/v.cpl,sales=leads*c,rev=sales*v.aov,profit=sales*gp-cost,need=cost+v.tp;
+ return{cost,leads,sales,rev,profit,roas:rev/v.b,be:cost/(v.b*v.m/100),maxCpl:v.b*c*gp/cost,maxCps:v.b*gp/cost,tCpl:v.b*c*gp/need,tCr:100*need/(leads*gp),tAov:need/(sales*v.m/100)}
+}
+function draw(){
+ const v={gst:$("gst").checked};ids.forEach(i=>v[i]=parseFloat($(i).value));const o=$("out");o.replaceChildren();
+ if(ids.some(i=>!isFinite(v[i])||v[i]<0)||!v.aov||!v.m||!v.b||!v.cpl||!v.cr||v.m>100||v.cr>100){o.append(el("p","Fill in every box. Sale value, margin, budget, cost per lead and buying rate must be more than zero, and percentages cannot go above 100.","err"));return}
+ const r=calc(v),row=(a,b)=>{const t=el("tr","");t.append(el("td",a),el("td",b,"n"));return t};
+ const p=Math.round(r.profit);
+ o.append(el("div",p>0?"Estimated profit: "+inr(p)+" a month":p<0?"Estimated loss: "+inr(-p)+" a month":"You break even: no profit and no loss","big"));
+ const w=el("div","","tw"),t=el("table",""),b=el("tbody","");
+ b.append(row("Leads",dec(r.leads)),row("Sales",dec(r.sales)),row("Sales value from ads",inr(r.rev)),row("Total cost of ads and fee",inr(r.cost)),row("Your ROAS",dec(r.roas)),row("Break-even ROAS, including fee",dec(r.be)),row("Most you can pay for one lead",inr(r.maxCpl)),row("Most you can pay for one sale",inr(r.maxCps)));
+ t.append(b);w.append(t);o.append(w,el("h3","To make "+inr(v.tp)+" profit"));
+ if(r.profit>=v.tp){o.append(el("p","Your numbers already reach this target. Increase the budget slowly and check cost per lead every week."));return}
+ o.append(el("p","Keep the budget the same and change any one of these:"));
+ const u=el("ul","");u.append(el("li","Bring cost per lead down from "+inr(v.cpl)+" to "+inr(r.tCpl)));
+ u.append(el("li",r.tCr<=100?"Raise the share of leads who buy from "+dec(v.cr)+"% to "+dec(r.tCr)+"%":"Selling to more leads cannot reach this target alone"));
+ u.append(el("li","Raise average sale value from "+inr(v.aov)+" to "+inr(r.tAov)));o.append(u);
+}
+document.querySelectorAll("input").forEach(i=>i.addEventListener("input",draw));draw();
+</script>
+</body>
+</html>

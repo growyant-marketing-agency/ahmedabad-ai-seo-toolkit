@@ -1,6 +1,6 @@
 # Ahmedabad AI & SEO Toolkit
 
-Free AI automation planner and local SEO tools for small businesses in Ahmedabad. It is one HTML file, with no signup, no API key and nothing to install.
+Free AI automation planner and local SEO tools for small businesses in Ahmedabad. It runs in the browser, with no signup, no API key and nothing to install.
 
 **[Open the toolkit](https://growyant-marketing-agency.github.io/ahmedabad-ai-seo-toolkit/)**
 
@@ -13,6 +13,12 @@ Free AI automation planner and local SEO tools for small businesses in Ahmedabad
 | **Area keywords** | Keyword ideas for your services in Nikol, Naroda, Satellite, Bopal and other areas. |
 | **Schema code** | LocalBusiness JSON-LD, ready to paste into your website. |
 | **WhatsApp and review QR** | A WhatsApp chat link, a Google review QR code and a review message in English, Gujarati or Hindi. |
+
+## Performance marketing calculator
+
+**[Open the calculator](https://growyant-marketing-agency.github.io/ahmedabad-ai-seo-toolkit/performance-marketing-calculator/)** to find your break-even ROAS, the most you can pay for a lead, and the profit you can expect from Meta Ads or Google Ads.
+
+Read the guide: **[How to choose a performance marketing agency in Ahmedabad](https://growyant-marketing-agency.github.io/ahmedabad-ai-seo-toolkit/blog/performance-marketing-agency-ahmedabad/)**
 
 ## Who it is for
 

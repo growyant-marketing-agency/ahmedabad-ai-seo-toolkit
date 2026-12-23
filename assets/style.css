@@ -1,0 +1,45 @@
+:root{--indigo:#1d2a5e;--ink:#1a1d2b;--soft:#565b70;--red:#a8322a;--paper:#fff;--ground:#eef0f6;--line:#cfd4e3;--ok:#1f6b4a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--ink);font:17px/1.55 system-ui,"Segoe UI","Noto Sans Gujarati","Noto Sans Devanagari",sans-serif}
+.wrap{max-width:980px;margin:auto;padding:0 20px}
+header{background:var(--indigo);color:#fff;padding:44px 0 0}
+h1{font-size:clamp(1.9rem,5vw,3rem);line-height:1.1;margin:0 0 14px;max-width:17em;letter-spacing:-.02em;text-wrap:balance}
+header p{max-width:38em;margin:0 0 30px;color:#dfe4f7}
+.print{height:22px;background:radial-gradient(circle at 11px 11px,#fff 2.5px,transparent 3px),radial-gradient(circle at 11px 11px,transparent 5.5px,#fff 6px,transparent 7px),var(--red);background-size:22px 22px}
+nav{display:flex;flex-wrap:wrap;gap:8px;padding:22px 0}
+nav button{background:var(--paper);color:var(--indigo);border:1px solid var(--line)}
+nav button[aria-selected=true]{background:var(--indigo);color:#fff;border-color:var(--indigo)}
+button{font:inherit;font-weight:600;padding:10px 16px;border-radius:6px;border:1px solid var(--indigo);background:var(--indigo);color:#fff;cursor:pointer}
+button.alt{background:#fff;color:var(--indigo)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+section.tool{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:clamp(18px,4vw,34px);margin-bottom:30px}
+[hidden]{display:none!important}
+h2{margin:0 0 6px;font-size:1.55rem;line-height:1.2}h3{margin:26px 0 8px;font-size:1.12rem}
+.hint{color:var(--soft);margin:0 0 18px;max-width:42em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px 18px}
+label{display:block;font-weight:600;font-size:.95rem}
+input,select,textarea{width:100%;font:inherit;font-weight:400;padding:10px;margin-top:5px;border:1px solid #9aa1b8;border-radius:6px;background:#fff;color:var(--ink)}
+.row{display:grid;grid-template-columns:1fr 92px;gap:12px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}
+.row label{font-weight:400;font-size:1rem}.row input{margin:0}
+.check{display:flex;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-weight:400;font-size:1rem;cursor:pointer}
+.check input{width:21px;height:21px;margin:3px 0 0;flex:none;accent-color:var(--indigo)}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 4px}
+.out{border-top:3px solid var(--red);margin-top:26px;padding-top:18px}
+.step{padding:16px 0;border-bottom:1px solid var(--line)}.step h3{margin:0 0 4px}
+.step ol{margin:8px 0;padding-left:22px}
+pre{background:var(--ground);border-radius:6px;padding:14px;white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.5 ui-monospace,Consolas,monospace;margin:8px 0}
+.score{font-size:2.6rem;font-weight:800;line-height:1;color:var(--indigo);font-variant-numeric:tabular-nums}
+.warn{border-left:4px solid var(--red);padding:4px 14px;margin:16px 0}
+.qr svg{width:210px;height:210px;display:block;background:#fff}
+.err{color:var(--red);font-weight:600}
+a{color:var(--indigo)}footer{padding:12px 0 50px;color:var(--soft)}
+@media print{header,nav,footer,.acts,.inputs{display:none!important}section.tool{border:0;padding:0}}
+.top{display:flex;flex-wrap:wrap;gap:6px 20px;padding-bottom:24px;font-size:.95rem}.top a,header p a{color:#fff}
+article{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:clamp(20px,5vw,48px);margin:26px 0;max-width:calc(42em + 98px)}
+article>*{max-width:42em}article h2{margin:36px 0 8px}article li{margin:5px 0}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:9px 12px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.cta{background:var(--indigo);color:#fff;border-radius:8px;padding:24px;margin:32px 0}.cta h2{margin:0 0 6px}.cta p{margin:0 0 16px}
+.btn{display:inline-block;background:#fff;color:var(--indigo);font-weight:600;padding:11px 18px;border-radius:6px;text-decoration:none;margin:0 8px 8px 0}
+.big{font-size:1.7rem;font-weight:800;color:var(--indigo);font-variant-numeric:tabular-nums;line-height:1.2}
+.inline{display:flex;gap:10px;align-items:flex-start;font-weight:400;margin-top:16px}.inline input{width:20px;height:20px;margin:3px 0 0;flex:none}
+@media print{.cta,.top{display:none}}
