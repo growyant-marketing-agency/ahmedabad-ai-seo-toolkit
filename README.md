@@ -20,6 +20,10 @@ Free AI automation planner and local SEO tools for small businesses in Ahmedabad
 
 Read the guide: **[How to choose a performance marketing agency in Ahmedabad](https://growyant-marketing-agency.github.io/ahmedabad-ai-seo-toolkit/blog/performance-marketing-agency-ahmedabad/)**
 
+## Free kit for fashion brands
+
+**[Digital marketing services for fashion brands in Ahmedabad](https://growyant-marketing-agency.github.io/ahmedabad-ai-seo-toolkit/blog/digital-marketing-services-fashion-brands-ahmedabad/)**: a 4-week reel calendar, shoot checklist, captions and WhatsApp replies to copy.
+
 ## Who it is for
 
 - Clothing shops, wedding wear showrooms and rental stores
