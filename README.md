@@ -24,6 +24,10 @@ Read the guide: **[How to choose a performance marketing agency in Ahmedabad](ht
 
 **[Digital marketing services for fashion brands in Ahmedabad](https://growyant-marketing-agency.github.io/ahmedabad-ai-seo-toolkit/blog/digital-marketing-services-fashion-brands-ahmedabad/)**: a 4-week reel calendar, shoot checklist, captions and WhatsApp replies to copy.
 
+## Growth marketing guide
+
+**[Growth marketing agency in Ahmedabad: what it does and a 90-day plan](https://growyant-marketing-agency.github.io/ahmedabad-ai-seo-toolkit/blog/growth-marketing-agency-ahmedabad/)**, with a table of common customer drop-offs and a test sheet to copy.
+
 ## Who it is for
 
 - Clothing shops, wedding wear showrooms and rental stores
