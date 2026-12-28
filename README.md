@@ -28,6 +28,10 @@ Read the guide: **[How to choose a performance marketing agency in Ahmedabad](ht
 
 **[Growth marketing agency in Ahmedabad: what it does and a 90-day plan](https://growyant-marketing-agency.github.io/ahmedabad-ai-seo-toolkit/blog/growth-marketing-agency-ahmedabad/)**, with a table of common customer drop-offs and a test sheet to copy.
 
+## Google Maps guide
+
+**[How to rank on Google Maps in Ahmedabad](https://growyant-marketing-agency.github.io/ahmedabad-ai-seo-toolkit/blog/rank-on-google-maps-ahmedabad/)**: why a shop may not show, what to fix first, a weekly routine and templates to copy.
+
 ## Who it is for
 
 - Clothing shops, wedding wear showrooms and rental stores
